@@ -8,7 +8,7 @@ Sales Executive Dashboard – Excel Data Analysis
 
  Dashboard Preview
 
-![Sales Executive Dashboard](dashboard.png)
+![Sales Executive Dashboard](./Dashboard.png)
 
 
 Key Performance Indicators (KPIs)
